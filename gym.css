@@ -1,0 +1,163 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#page1{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-attachment: fixed;
+}
+#page1::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("https://www.apple.com/v/apple-vision-pro/j/images/overview/hero/hero__cvgr5aj1ttsi_large.jpg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: whitesmoke;
+    z-index: -2;
+}
+#page1::after{
+  content: "";
+  inset: 0;
+  position: fixed;
+  background: linear-gradient(
+      to bottom,
+      transparent 30%,
+      rgba(255,255,255,0.6) 75%,
+      white 100%
+  );
+  z-index: -1;
+  pointer-events: none;
+}
+#footer{
+    display: flex;
+    width: 100%;
+    bottom:7%;
+    align-items: end;
+    justify-content: space-between;
+    padding: 0 7vw;
+    height: 20vh;
+    z-index: 1;
+    position: fixed;
+}
+#footer .right h1{
+    font-size: 68px;
+    color: #2e3030;
+    font-weight: light;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#footer .right p{
+    font-size: 28px;
+    padding-left:1vw;
+    font-weight: bold;
+    color: #2e3030;
+     font-family: Arial, Helvetica, sans-serif;
+}
+.left .rButton{
+    background-color: transparent;
+    color: black;
+    border-radius: 23px;
+    padding:9px 14px;
+    border: 1px solid rgb(25, 24, 24);
+    font-size: 20px;
+    cursor: pointer;
+}
+.left .rButton:hover{
+    background-color: #1a1b1c;
+    color:white;
+}
+
+#footer .left{
+    align-items: center;
+    display: flex;
+    gap: 0.6vw;
+}
+.left .lButton{
+    background-color: #000305;
+    color: rgb(247, 242, 242);
+    border-radius: 23px;
+    padding:9px 18px;
+    border: 1px solid rgb(244, 239, 239);
+    font-size: 20px;
+    cursor: pointer;
+}
+#page2{
+    background-color: rgba(255, 255, 255, 0.409);
+    height: 90vh;
+    width: 100%;
+    z-index: 9;
+    backdrop-filter: blur(30px);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    position: relative;
+}
+#page2>p{
+    text-align: center;
+    padding:10vw;
+    font-size: 3vw;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 540;
+}
+#page3{
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    z-index: 2;
+}
+#page3>video{
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+}
+#page1>nav{
+    display: flex;
+    height: 5vh;
+    width: 100%;
+    background-color:white;
+    font-size: 10px;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    position: fixed;
+    z-index: 10;
+}
+#page1 #nav2{
+    display: flex;
+    height: 18vh;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 25vw;
+    background-color: white;
+}
+#page1>nav h1{
+    font-weight: lighter;
+    font-size: 14px;
+}
+#page1>nav #icon{
+    font-size: 20px;
+    font-weight: lighter;
+}
+#page1>nav i{
+    font-size: 12px;
+}
+#arrange{
+    position: absolute;
+    align-items: end;
+    right:0%;
+
+
+}
